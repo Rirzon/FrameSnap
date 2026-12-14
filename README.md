@@ -44,4 +44,4 @@ Install Go 1.22 or later, then run `build.ps1` on Windows. No third-party Go mod
 
 ## License
 
-MIT. See LICENSE.
+[MIT](LICENSE)
